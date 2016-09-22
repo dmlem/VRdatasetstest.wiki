@@ -1,0 +1,9 @@
+Lighting in Unity is fairly simple. All lights, no matter what they are, are objects and each type creates a different effect. The main (basic) parts that they each have in common is that they all have is that they can cast a light of any color, can be manipulated in terms of intensity, and can create shadows.
+
+Directional Lights are essentially best to be thought of as an omnipresent light source. They will cast a light in a single universal direction from an non viewable source. The best real life example would be like the light cast from the sun.
+
+Spot lights are quite literally lights that are directed into a singular spot. The light calculates the angle in which it will extend to and casts the light in only that angle. Its best to think of spot lights as spotlights you’d see in real life, such as flashlights.
+
+Point Lights are lights that cover a radius that are usually used when there is an identifiable source of illumination. For example, a good example is a torch, where if you have a torch object in a dark room. Logically it would be dark except for the small area that the torch would be in, which would be denoted by the point light. Usually it is good to associate point lights with objects due to this.
+
+The Area light is different in a sense that it uses baked lighting, which has something to do with global illumination. Apparently it is processor heavy but from my understanding the area light is defined by a rectangular space and gives off light in some rage of that space dynamically. That said, testing it was out of the question as they are not available during runtime and my computer couldn’t exactly handle it.
